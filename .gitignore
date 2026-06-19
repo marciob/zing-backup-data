@@ -1,0 +1,22 @@
+# ─────────────────────────────────────────────────────────────
+#  NEVER commit personal Zing data or anything containing a token
+# ─────────────────────────────────────────────────────────────
+
+# Proxy captures — these contain your live Bearer token + account data
+*.har
+
+# All exported personal data (history, profile, catalog, etc.)
+zing_export/
+
+# Any stray token / credential files
+*.token
+*.jwt
+zing_tok*.txt
+
+# OS / editor / Python noise
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
